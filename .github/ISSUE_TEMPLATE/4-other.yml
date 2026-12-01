@@ -8,21 +8,24 @@ body:
       value: |
         Pick the form for whatever went wrong first. For example, if the transcript is missing what other people said because their audio wasn't recorded, use "Recording problem".
 
-        If MeetCap quits unexpectedly or freezes, the quickest way to tell us is to right-click the MeetCap icon in the menu bar and choose Report a Problem. It sends your message along with the crash or freeze report, and it isn't posted publicly.
+        If MeetCap quits unexpectedly or freezes, the quickest way to tell us is to right-click the MeetCap icon in the menu bar (on Windows, the system tray) and choose Report a Problem. It sends your message along with the crash or freeze report, and it isn't posted publicly.
 
         Issues here are public, so please don't attach recordings or paste transcript or minutes text; the answers below are all we need.
 
         按最早出问题的那一步选表。比如逐字稿里没有对方说的话，是因为没录到对方的声音，就选“录音有问题”。
 
-        MeetCap 闪退或卡住时，最快的办法是用 app 里的反馈：右键点菜单栏的 MeetCap 图标，选“反馈问题”。它会连同崩溃和卡顿记录一起发给我们，不会公开。
+        MeetCap 闪退或卡住时，最快的办法是用 app 里的反馈：右键点菜单栏（Windows 上是托盘）里的 MeetCap 图标，选“反馈问题”。它会连同崩溃和卡顿记录一起发给我们，不会公开。
 
         Issue 是公开的，请不要附录音，也不要贴逐字稿或纪要原文，填下面几项就够了。
   - type: input
-    id: macos
+    id: system
     attributes:
-      label: "macOS version / macOS 版本"
-      description: "Apple menu › About This Mac. / 苹果菜单 › 关于本机。"
-      placeholder: "15.5"
+      label: "Operating system and version / 系统和版本"
+      description: |
+        Mac: Apple menu › About This Mac. Windows: press Windows key + R, type winver, and press Enter.
+
+        Mac：苹果菜单 › 关于本机。Windows：按 Windows 键 + R，输入 winver 后回车。
+      placeholder: "macOS 15.5 / Windows 11 24H2"
     validations:
       required: true
   - type: input
@@ -30,9 +33,9 @@ body:
     attributes:
       label: "MeetCap version / MeetCap 版本"
       description: |
-        With the meeting window open, choose MeetCap › About MeetCap, or run `meetcap --version` in Terminal.
+        Right-click the MeetCap icon in the menu bar (on Windows, the system tray) and choose About MeetCap, or run `meetcap --version` in Terminal.
 
-        打开会议窗口，点菜单栏的 MeetCap › 关于 MeetCap，或在终端里运行 `meetcap --version`。
+        右键点菜单栏（Windows 上是托盘）里的 MeetCap 图标，选“关于 MeetCap”，或者在终端里运行 `meetcap --version`。
       placeholder: "1.0.0"
     validations:
       required: true
@@ -42,7 +45,8 @@ body:
       label: "How did you install MeetCap? / 怎么装的"
       options:
         - "Download page (meetcap.seacen.dev/download) / 下载页"
-        - "Terminal command (install.sh) / 终端里的一行命令"
+        - "Microsoft Store / 微软商店"
+        - "Terminal command (install.sh, Mac) / 终端里的一行命令（Mac）"
     validations:
       required: true
   - type: dropdown
@@ -66,8 +70,8 @@ body:
 
         用你自己的话说就好；如果看到了提示，请原样贴上。
       placeholder: |
-        e.g. A meeting recorded on my other Mac doesn't show up on this one.
-        例：在另一台 Mac 上录的会，这台上看不到。
+        e.g. A meeting recorded on my other computer doesn't show up on this one.
+        例：在另一台电脑上录的会，这台上看不到。
     validations:
       required: true
   - type: textarea
@@ -81,9 +85,9 @@ body:
     attributes:
       label: "Output of meetcap doctor / meetcap doctor 的检查结果"
       description: |
-        Run `meetcap doctor` in Terminal and paste everything it prints. If Terminal can't find the command, run `~/.local/bin/meetcap doctor`. It shows folder paths on your computer; delete any you'd rather not share.
+        Run `meetcap doctor` in Terminal and paste everything it prints. On a Mac, if Terminal can't find the command, run `~/.local/bin/meetcap doctor`. It shows folder paths on your computer; delete any you'd rather not share.
 
-        在终端里运行 `meetcap doctor`，把显示的内容全部贴上。如果终端提示找不到命令，运行 `~/.local/bin/meetcap doctor`。结果里有电脑上的文件夹路径，不想公开的可以删掉。
+        在终端里运行 `meetcap doctor`，把显示的内容全部贴上。在 Mac 上，如果终端提示找不到命令，运行 `~/.local/bin/meetcap doctor`。结果里有电脑上的文件夹路径，不想公开的可以删掉。
       render: shell
     validations:
       required: false

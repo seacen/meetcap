@@ -1,8 +1,8 @@
 # MeetCap Privacy Notice
 
-Last updated: October 18, 2026
+Last updated: November 20, 2026
 
-Effective: October 18, 2026
+Effective: November 20, 2026
 
 ## Summary
 
@@ -61,10 +61,10 @@ A voiceprint is data derived from the characteristics of a person's voice. It is
 
 ## 6. Third-party services you choose
 
-MeetCap sends information over the network only in these cases, and only when you choose or start them:
+MeetCap sends information over the network only in these cases:
 
 1. **AI services.** To produce summaries, minutes and translations, MeetCap sends the transcript text, background information about the meeting, and your glossary directly from your device to the AI service you choose: either an AI provider whose API key you add, or an agent installed on your device (such as Claude Code or Codex). If you choose to use a provider with an API key, MeetCap first tells you where the text will go and turns that provider on only after you agree. That provider's terms and privacy policy govern how it handles this information. We do not receive it and cannot access it. You can also have MeetCap install and run a local model on your device, in which case the text does not leave your device.
-2. **Downloading models and installation files.** When you install MeetCap, or download a speech recognition model or a local AI model for minutes, MeetCap downloads files from GitHub, Hugging Face, ModelScope and our website. GitHub, Hugging Face and ModelScope may log routine network information such as your IP address, under their own privacy policies. What our website records is described in Section 4. None of your meeting content is sent during these downloads.
+2. **Checking for updates and downloading.** MeetCap checks for new versions on its own. When you install MeetCap, or download a speech recognition model or a local AI model for minutes, MeetCap downloads files from GitHub, Hugging Face, ModelScope and our website. GitHub, Hugging Face and ModelScope may log routine network information such as your IP address, under their own privacy policies. What our website records is described in Section 4. None of your meeting content is sent in either case. On Windows, MeetCap is installed and updated through the Microsoft Store. The first time you open it, Windows gets a license for MeetCap from Microsoft. Microsoft handles this under its own privacy statement; MeetCap is not involved.
 3. **Agents reading your meeting library.** When you use the MeetCap agent skill in an agent, the agent can read the content of your meeting library. How the agent handles that content is governed by its provider's terms.
 4. **Cloud storage services.** If your meeting library is in a cloud storage service, that service syncs the files under its own terms and privacy policy.
 

@@ -13,7 +13,8 @@
 <p align="center">
   <a href="https://github.com/seacen/meetcap/releases/latest"><img src="https://img.shields.io/github/v/release/seacen/meetcap?style=flat-square&label=version&color=1D1D1F" alt="version"></a>
   <img src="https://img.shields.io/badge/macOS_14.2%2B-Apple_silicon_%7C_Intel-1D1D1F?style=flat-square" alt="macOS 14.2 or later, Apple silicon or Intel">
-  <img src="https://img.shields.io/badge/Windows_%C2%B7_iPhone-coming_soon-8E8E93?style=flat-square" alt="Windows and iPhone coming soon">
+  <img src="https://img.shields.io/badge/Windows_10_22H2%2B-x64_%7C_Arm_on_Windows_11-1D1D1F?style=flat-square" alt="Windows 11 or Windows 10 22H2; x64, or Arm on Windows 11">
+  <img src="https://img.shields.io/badge/iPhone-coming_soon-8E8E93?style=flat-square" alt="iPhone version coming soon">
   <img src="https://img.shields.io/badge/Free-1D1D1F?style=flat-square" alt="Free">
 </p>
 
@@ -57,7 +58,7 @@ MeetCap knows what the meeting is about, so you keep up during the meeting and g
 - **Knows who said what.** MeetCap tells speakers apart automatically and suggests who's who, with its reasoning, for you to confirm. Name someone once and they're recognized in later meetings.
 - **English, Chinese, or both.** Meetings that switch languages mid-sentence are transcribed too. Get the minutes in English, Chinese, or both.
 - **Captions now, a clean transcript later.** Live captions during the meeting, then a full second pass once it ends. No headphones? The other side's words still appear only once.
-- **Any meeting.** Any app or browser tab, a meeting room, or a recording you already have. Start it from the menu bar, with a hotkey, from your agent, or on a schedule.
+- **Any meeting.** Any app or browser tab, a meeting room, or a recording you already have. Start it from the menu bar or system tray, with a hotkey, from your agent, or on a schedule.
 - **Built to hold up.** Keeps recording offline, keeps what you recorded if the app quits unexpectedly, and runs on a 16 GB computer alongside your meeting app and a browser.
 
 ### Free
@@ -78,22 +79,24 @@ Let your agent run MeetCap, or let MeetCap run your agent. Start wherever you al
 <p align="center"><img src="assets/pillar-3-en.gif" width="960" alt="Tell your AI to record the meeting and it does; MeetCap also runs your AI for summaries and minutes; weeks later, ask your AI and it finds the line."></p>
 
 - **From your agent.** Tell your agent "record this one" and it does. Mid-meeting, ask what you missed. Afterward, get the minutes or find the meeting where the budget came up. Claude Code, Codex, and any agent that can load a skill can do this, right in the chat you already have open.
-- **From MeetCap.** Rather click the menu bar than open a chat? MeetCap runs your agent in the background to write live summaries and minutes. It works with 20+ agents, on the subscription you already have, at no extra cost.
+- **From MeetCap.** Rather click MeetCap's icon than open a chat? MeetCap runs your agent in the background to write live summaries and minutes. It works with 20+ agents, on the subscription you already have, at no extra cost.
 - **Your own API key.** No agent? Use your own key with the Claude API or any OpenAI-compatible service. Text goes only to the service you set up.
-- **A local model.** MeetCap downloads and sets up a model on your computer. It writes summaries and minutes right there: no key, no account, and no text leaves your computer.
+- **A local model.** MeetCap downloads and sets up a model on your computer. It writes the minutes right there, and on a Mac the live summaries too: no key, no account, and no text leaves your computer.
 - **Find any past meeting by asking.** Each meeting is a set of plain files, so any AI that can read your files can find who said what and what was decided.
 
 ## Install
 
-**[Download MeetCap for Mac →](https://meetcap.seacen.dev/download)** Open it and follow the short setup.
+**[Download MeetCap →](https://meetcap.seacen.dev/download)** Open it and follow the short setup.
 
-Needs a Mac with macOS 14.2 or later, Apple silicon or Intel; Windows and iPhone versions are coming soon.
-
-Prefer the terminal? One line does it:
+**Mac:** macOS 14.2 or later, Apple silicon or Intel. Prefer the terminal? One line does it:
 
 ```sh
 curl -fsSL https://meetcap.seacen.dev/install.sh | bash
 ```
+
+**Windows:** Windows 11 or Windows 10 22H2. MeetCap installs from the Microsoft Store, and the Store keeps it up to date. No administrator rights needed. On an Arm PC you need Windows 11, where MeetCap runs through Windows' built-in emulation.
+
+The iPhone version is coming soon.
 
 Permissions, models, uninstalling and the rest are covered at [meetcap.seacen.dev](https://meetcap.seacen.dev/docs/).
 

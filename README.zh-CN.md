@@ -13,7 +13,8 @@
 <p align="center">
   <a href="https://github.com/seacen/meetcap/releases/latest"><img src="https://img.shields.io/github/v/release/seacen/meetcap?style=flat-square&label=%E7%89%88%E6%9C%AC&color=1D1D1F" alt="版本"></a>
   <img src="https://img.shields.io/badge/macOS_14.2%2B-Apple_%E8%8A%AF%E7%89%87_%7C_Intel-1D1D1F?style=flat-square" alt="macOS 14.2 或更高版本，Apple 芯片或 Intel">
-  <img src="https://img.shields.io/badge/Windows_%C2%B7_iPhone-%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85-8E8E93?style=flat-square" alt="Windows 和 iPhone 版敬请期待">
+  <img src="https://img.shields.io/badge/Windows_10_22H2%2B-x64_%7C_Arm_%E9%9C%80_Windows_11-1D1D1F?style=flat-square" alt="Windows 11 或 Windows 10 22H2；x64，Arm 电脑需 Windows 11">
+  <img src="https://img.shields.io/badge/iPhone-%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85-8E8E93?style=flat-square" alt="iPhone 版敬请期待">
   <img src="https://img.shields.io/badge/%E5%85%8D%E8%B4%B9-1D1D1F?style=flat-square" alt="免费">
 </p>
 
@@ -57,7 +58,7 @@
 - **分清谁说的**：自动分出说话人，按对话里的线索猜出是谁、请你确认；给说话人起过一次名字，以后开会就能认出来。
 - **中英都行**：中英混说照样识别，纪要可以出中英两份。
 - **逐字稿又快又准**：会上边说边出字幕；散会后整场重新识别一遍，更准；开着外放，也不会出现重复的句子。
-- **什么会都能录**：任何会议软件或浏览器里的会、线下会、已有的录音文件都行；菜单栏、快捷键、智能体、定时都能开录。
+- **什么会都能录**：任何会议软件或浏览器里的会、线下会、已有的录音文件都行；菜单栏或托盘、快捷键、智能体、定时都能开录。
 - **靠得住**：断网照常录，程序意外退出也不丢；16 GB 内存的电脑和会议软件、浏览器一起开着也跑得动。
 
 ### 免费
@@ -78,22 +79,24 @@
 <p align="center"><img src="assets/pillar-3-zh.gif" width="960" alt="跟你的 AI 说一句就开录；MeetCap 也能叫你的 AI 写小结和纪要；几周后问一句，它就找到那句话。"></p>
 
 - **在智能体里用**：任意支持 Skill 的智能体（Claude Code、Codex 等）都能用。和它直接对话，它自动知道与 MeetCap 交互：不论是开始、停止录制，给说话人起名，写小结和纪要，查会议历史，还是会中随时辅助你，一切都如此丝滑。
-- **在 MeetCap 里用**：不想开对话，点一下菜单栏。会中小结和会后纪要，MeetCap 交给你电脑上的智能体在后台写好。二十多种智能体都能接，用你现有的订阅，不用另外花钱。
+- **在 MeetCap 里用**：不想开对话，就点一下菜单栏或托盘里的 MeetCap。会中小结和会后纪要，MeetCap 交给你电脑上的智能体在后台写好。二十多种智能体都能接，用你现有的订阅，不用另外花钱。
 - **用自己的 API 密钥**：没有智能体，就填一个 API 密钥：Claude API 或任何兼容 OpenAI 的服务都行。逐字稿只发给这一家。
-- **用本地模型**：让 MeetCap 下载装好一个本地模型，小结和纪要就在你的电脑上写，不用密钥，也不用账号。
+- **用本地模型**：让 MeetCap 下载装好一个本地模型，纪要就在你的电脑上写（Mac 上会中小结也是），不用密钥，也不用账号。
 - **以前的会，问一句就找到**：每场会都存成普通文件，能读文件的 AI 都查得到；谁说过什么、定过什么，问一句就翻出来。
 
 ## 安装
 
-**[下载 MeetCap for Mac →](https://meetcap.seacen.dev/download)** 打开后跟着首次设置走几步就好。
+**[下载 MeetCap →](https://meetcap.seacen.dev/download)** 打开后跟着首次设置走几步就好。
 
-需要 macOS 14.2 或更高版本的 Mac，Apple 芯片和 Intel 都可以；Windows 和 iPhone 版敬请期待。
-
-习惯用终端的话，一行命令也能装：
+**Mac**：需要 macOS 14.2 或更高版本，Apple 芯片和 Intel 都可以。习惯用终端的话，一行命令也能装：
 
 ```sh
 curl -fsSL https://meetcap.seacen.dev/install.sh | bash
 ```
+
+**Windows**：需要 Windows 11 或 Windows 10 22H2。从微软商店安装，也由商店负责更新，不用管理员权限。Arm 芯片的电脑要装 Windows 11，MeetCap 靠系统自带的模拟运行。
+
+iPhone 版敬请期待。
 
 权限、模型、卸载等其余说明见[文档站](https://meetcap.seacen.dev/zh-cn/docs/)。
 
