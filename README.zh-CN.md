@@ -7,7 +7,7 @@
 <h3 align="center">只管开口，句句在手。</h3>
 
 <p align="center">
-  <a href="https://meetcap.seacen.dev/download"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-zh-dark.svg"><img src="assets/download-zh.svg" height="48" alt="下载 Mac 版"></picture></a>
+  <a href="https://meetcap.seacen.dev/download"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-zh-dark.svg"><img src="assets/download-zh.svg" height="54" alt="下载 MeetCap"></picture></a>
 </p>
 
 <p align="center">

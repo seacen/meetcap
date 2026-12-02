@@ -7,7 +7,7 @@
 <h3 align="center">All ears. All yours.</h3>
 
 <p align="center">
-  <a href="https://meetcap.seacen.dev/download"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-en-dark.svg"><img src="assets/download-en.svg" height="48" alt="Download for Mac"></picture></a>
+  <a href="https://meetcap.seacen.dev/download"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-en-dark.svg"><img src="assets/download-en.svg" height="54" alt="Download MeetCap"></picture></a>
 </p>
 
 <p align="center">
